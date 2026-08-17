@@ -1,0 +1,27 @@
+# Monorepo Gitignore
+
+# Python/Backend
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/.env
+**/*.egg-info/
+**/dist/
+**/build/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.db
+**/*.sqlite3
+**/logs/
+
+# Node/Frontend
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.next/
+**/out/
+**/.DS_Store
+**/*.pem
+**/*.tsbuildinfo
+**/next-env.d.ts

@@ -1,0 +1,12 @@
+# forge project config — feed this straight to `forge new --config <file>`
+# to skip the interactive wizard entirely (handy for CI / repeatable setups).
+name: my_service
+template: layered-mvc      # run `forge templates` to see available keys
+db: postgresql              # or: sqlite
+git: true                   # run `git init` + first commit
+
+# Domain modules to scaffold immediately after the project is created.
+# Equivalent to running `forge module <name>` once per entry.
+modules:
+  - User
+  # - RepairRequest
